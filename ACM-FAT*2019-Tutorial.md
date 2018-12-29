@@ -1,6 +1,6 @@
 Date: Tue, January 29, 2019
 
-Time: 3:00 - 6:30pm
+Time: 3:00 - 6:30pm (with 30 minute break)
 
 Location: Atlanta, Georgia
 
