@@ -15,4 +15,4 @@ Please join the slack channel dedicated to this tutorial
 2. Subscribe to the #fat-tutorial-2019 channel
 3. Complete the simple 3 question survey so we can tailor the survey to our audience.   Be sure to click the "complete survey" button after answering the 3 questions.
 
-The slack channel contains important information to aid you with this hands-on tutorial, including the installation guide we will be using for the tutorial. Thanks!
+The slack channel contains important information to aid you with this hands-on tutorial, including the [installation guide](https://github.com/IBM/AIF360/blob/master/docs/FAT2019-Tutorial/Installation_Guide.pdf) we will be using for the tutorial. Thanks!
