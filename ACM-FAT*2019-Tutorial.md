@@ -8,7 +8,7 @@ Presenters: Rachel Bellamy, Michael Hind, Karthikeyan Natesan Ramanurthy, Kush R
 
 Conference [link](https://www.fatconference.org/2019/acceptedtuts.html)
 
-Video:  [Part 1](https://youtu.be/XCFDckvyC0M) [Part 2](https://youtu.be/_TueqDj_vfU)
+Video:  [Part 1](https://youtu.be/XCFDckvyC0M), [Part 2](https://youtu.be/_TueqDj_vfU)
 
 ## Attendees ##
 
