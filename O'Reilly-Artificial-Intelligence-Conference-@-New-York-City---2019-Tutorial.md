@@ -6,7 +6,7 @@ Location: New York City, New York
 
 Presenters: Karthikeyan Natesan Ramanurthy, Kush R Varshney
 
-Conference [link](https://www.fatconference.org/2019/acceptedtuts.html)
+Conference [link](https://conferences.oreilly.com/artificial-intelligence/ai-ny/public/schedule/detail/73598)
 
 ## Attendees ##
 
