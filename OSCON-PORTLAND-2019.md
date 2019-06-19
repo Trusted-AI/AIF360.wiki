@@ -1,9 +1,7 @@
-**How to Mitigate Machine Learning Bias**
+**Removing Bias in Machine Learning Using Open Source**
 
-OSCON 2019
-
-Length: 90min
-
+Conference Abstract: https://conferences.oreilly.com/oscon/oscon-or/public/schedule/detail/79460
+Date/Location: 1:30pm–3:00pm Tuesday, July 16, 2019   Location: E145
 Speakers: Ana Echeverri, Trisha Mahoney
 
 Please join the slack channel dedicated to this tutorial: https://aif360.slack.com
