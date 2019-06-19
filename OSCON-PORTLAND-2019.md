@@ -1,6 +1,7 @@
 **Removing Bias in Machine Learning Using Open Source**
 
-Conference Abstract: https://conferences.oreilly.com/oscon/oscon-or/public/schedule/detail/79460
+Conference Abstract: 
+https://conferences.oreilly.com/oscon/oscon-or/public/schedule/detail/79460
 Date/Location: 1:30pm–3:00pm Tuesday, July 16, 2019   Location: E145
 Speakers: Ana Echeverri, Trisha Mahoney
 
