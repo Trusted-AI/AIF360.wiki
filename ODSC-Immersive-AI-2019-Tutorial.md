@@ -66,9 +66,9 @@ Linux/MacOS
 ```
 cd ~/Downloads/tutorial_files
 ```
-4. Run the `copy_files.py` script which will copy the necessary datasets and notebooks to the correct location in the AIF360 toolbox.
+4. Run the `copy_datasets.py` script which will copy the necessary datasets to the correct location in the AIF360 toolbox.
 ```
-python copy_files.py
+python copy_datasets.py
 ```
 
 **NOTE: By running this script, you acknowledge the responsibility for reading and abiding by any copyright/usage rules and restrictions as stated on the corresponding links:**
