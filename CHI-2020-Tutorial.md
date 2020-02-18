@@ -8,6 +8,4 @@
 
 **CHI Program**: [link](https://chi2020.acm.org/authors/accepted-courses/#HotTopic13)
 
-# Goal of the Course
-We will address the following questions:
-* What is 
+Coming soon
