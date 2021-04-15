@@ -1,4 +1,5 @@
 **Dates** (Two sessions):
+
 Monday May 10: JST 08-10 / CEST 00-02 / PDT 16-18 (previous day) / EDT 19-21 (previous day)
 Wednesday May 12: CEST 16-18 / PDT 08-10 / EDT 11-13 / JST 00-02 (next day)
 
