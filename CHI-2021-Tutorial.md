@@ -6,3 +6,4 @@
 
 **Instructors**: Yunfeng Zhang, Rachel Bellamy
 
+**[Slides](https://zywind.github.io/assets/pdf/CHI21-Introduction%20to%20AI%20fairness.pdf)**
