@@ -4,6 +4,6 @@
 
 **Location**: Online Virtual Conference
 
-**Instructors**: Yunfeng Zhang, Rachel Bellamy
+**Instructors**: Yunfeng Zhang, Rachel Bellamy, Vera Liao, Moninder Singh
 
 **[Download Slides](https://zywind.github.io/assets/pdf/CHI21-Introduction%20to%20AI%20fairness.pdf)**
